@@ -6,9 +6,9 @@ Information Technology student at Pangasinan State University, specializing in D
 
 - [BAISKET](https://github.com/RovicRetuya/BAISKET-Analytics) — Streamlit sales analytics, product clustering, and market basket recommendations for small businesses.
 - [DeFaketive](https://github.com/RovicRetuya/DeFaketive) — Philippine marketplace review collection, Taglish sentiment analysis, and review-risk reporting.
-- [Airflow Project](https://github.com/RovicRetuya/Airflow-Project) — Data warehousing coursework using Apache Airflow and Docker Compose.
-- [Data Mining with R](https://github.com/RovicRetuya/DataMining3B) — Coursework in data mining and unsupervised learning.
-- [Simple Banking Terminal](https://github.com/RovicRetuya/Simple-Banking-Terminal-Java-Project) — Java console project demonstrating object-oriented programming.
+- [Airflow Project](https://github.com/RovicRetuya/Airflow-Data-Warehouse) — Data warehousing coursework using Apache Airflow and Docker Compose.
+- [Data Mining with R](https://github.com/RovicRetuya/R-Data-Mining) — Coursework in data mining and unsupervised learning.
+- [Simple Banking Terminal](https://github.com/RovicRetuya/Java-Banking-System) — Java console project demonstrating object-oriented programming.
 
 ## Tools and languages
 
