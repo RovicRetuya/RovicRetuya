@@ -1,16 +1,18 @@
-## Hi there 👋
+# Ryan Rovic Retuya
 
-<!--
-**RovicRetuya/RovicRetuya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Information Technology student focused on data analytics at Pangasinan State University. I build practical projects around data analysis, small business decision support, web applications, and software development.
 
-Here are some ideas to get you started:
+## Selected projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [BAISKET](https://github.com/RovicRetuya/Elective4) — Streamlit app for sales analysis, product clustering, and market basket recommendations.
+- [DeFaketive](https://github.com/RovicRetuya/Capstone-Version-Control) — Research prototype for marketplace review collection and sentiment and review-risk reporting.
+- [Airflow Project](https://github.com/RovicRetuya/Airflow-Project) — Data warehousing project using Apache Airflow.
+- [Simple Banking Terminal](https://github.com/RovicRetuya/Simple-Banking-Terminal-Java-Project) — Java terminal app demonstrating object-oriented programming.
+
+## Languages
+
+Python · R · Java · HTML
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/ryan-rovic-retuya-5054ab436/)
